@@ -1,0 +1,273 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#container {
+
+    display: grid;
+    grid-template-columns: 50px repeat(26, 100px);
+    grid-template-rows: 50px repeat(20, 50px);
+    overflow: auto;
+    width: 100vw;
+    height: 100vh;
+}
+
+.cells {
+    border: 1px solid #888484;
+    padding: 5px;
+    background-color: #E6EDED;
+}
+
+.heading-cell {
+    font-weight: bold;
+    align-items: center;
+}
+
+.selectedCell {
+    background-color: aliceblue
+}
+
+
+
+
+#copybtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.Components {
+    background-color: #E6EDED;
+    padding: 0px;
+}
+
+#cutbtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+
+}
+
+#clipboardbtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+#fontSelector {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    width: auto;
+
+}
+
+#fontSizeSelect {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    width: auto;
+
+}
+
+#boldbtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    width: auto;
+    font-weight: bolder;
+
+}
+
+#italicbtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    width: auto;
+    font-weight: bolder;
+}
+
+#underlinebtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    width: auto;
+    font-weight: bolder;
+}
+
+#left-align {
+
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    width: auto;
+    font-weight: bolder;
+}
+
+#center-align {
+
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    width: auto;
+    font-weight: bolder;
+
+}
+
+#sortBtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    width: auto;
+    font-weight: bolder;
+}
+
+#sortZ-ABtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    width: auto;
+    font-weight: bolder;
+}
+
+#right-align {
+
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    width: auto;
+    font-weight: bolder;
+}
+
+#textColorBtn {
+
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    width: auto;
+    font-weight: bolder;
+}
+
+#bgColorBtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    width: auto;
+    font-weight: bolder;
+}
+
+#cloudSaveBtn {
+
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    width: auto;
+    font-weight: bolder;
+}
+
+#downloadBtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    width: auto;
+    font-weight: bolder;
+
+}
+
+
+
+
+
+.navbar {
+    width: 100%;
+    height: 40px;
+    background: RGB(28, 126, 102);
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    border-bottom: 1px solid #d0d0d0;
+    user-select: none;
+}
+
+.menu-item {
+    margin-right: 20px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 14px;
+
+    color: white;
+    border-radius: 5px;
+}
+
+.menu-item:hover {
+    background: RGB(230, 237, 237);
+    color: green;
+    font-weight: bolder;
+}
+
+#filterBtn {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    width: auto;
+    font-weight: bolder;
+}
+
+#search-txt {
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    width: auto;
+    font-weight: bolder;
+}
+
+.search-highlight {
+    background-color: #fef08a !important;
+    color: black !important;
+    outline: 2px solid #eab308 !important;
+}

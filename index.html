@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Sheet Clone</title>
+    <link rel="stylesheet" href="google.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+
+    <div class="navbar">
+        <div class="menu-item">File</div>
+        <div class="menu-item">Home</div>
+        <div class="menu-item">Insert</div>
+        <div class="menu-item">Layout</div>
+        <div class="menu-item">Help</div>
+    </div>
+
+
+    <div class="Components">
+        <button id="copybtn"><i class="fa-solid fa-copy"></i></button>
+        <button id="cutbtn"><i class="fa-solid fa-scissors"></i></button>
+        <button id="clipboardbtn"><i class="fa-solid fa-clipboard"></i></button>
+
+
+        <select id="fontSelector">
+            <option value="Arial">Arial</option>
+            <option value="Courier New">Courier New</option>
+            <option value="Times New Roman">Times New Roman</option>
+            <option value="Verdana">Verdana</option>
+            <option value="Roboto Mono">Roboto Mono</option>
+            <option value="monospace">Monospace</option>
+        </select>
+
+
+        <select id="fontSizeSelect">
+            <option value="">Size</option>
+
+        </select>
+
+        <button id="boldbtn">B</button>
+        <button id="italicbtn">I</button>
+        <button id="underlinebtn">
+            <ul>U</ul>
+        </button>
+        <button id="left-align"><i class="fa-solid fa-align-left"></i></button>
+        <button id="center-align"><i class="fa-solid fa-align-center"></i></button>
+        <button id="right-align"><i class="fa-solid fa-align-right"></i></button>
+
+        <input type="color" id="colorPicker" style="display:none;">
+        <button id="textColorBtn" class="text-color-icon">
+            <i class="fa-solid fa-font"></i>
+
+
+
+
+        </button>
+
+        <input type="color" id="bgColorPicker" style="display:none;">
+        <button id="bgColorBtn" class="bg-color-icon">
+            <i class="fas fa-fill"></i>
+
+
+
+
+        </button>
+
+        <button id="cloudSaveBtn">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+        </button>
+
+        <button id="downloadBtn">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+        </button>
+
+
+        <button id="sortBtn">Sort A-Z</button>
+
+        <button id="sortZ-ABtn">Sort Z-A</button>
+
+        <button id="filterBtn">
+            <i class="fa-solid fa-filter"></i>
+        </button>
+
+        <input type="search" id="search-txt" placeholder="Search">
+
+
+
+    </div>
+
+    <div id="container">
+
+
+    </div>
+
+
+    <script src="sheet.js"></script>
+</body>
+
+</html>
